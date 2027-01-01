@@ -150,6 +150,9 @@ input[type=range]:disabled{opacity:.4}
 .dj-qchip span{flex-shrink:99999}
 /* Длинный список уходит под мягкий переход, а не обрывается посреди строки. */
 :is(.dj-tree,.dj-pane:not(#player-queue,:has(.wave-stage)))::after{content:"";display:block;flex:none;position:sticky;z-index:1;bottom:-10px;height:30px;background:linear-gradient(transparent,var(--card) 80%);pointer-events:none}
+@media (min-width:861px) {
+  #player-queue [class*="_list_"]{padding-bottom:26px;mask:linear-gradient(#000 calc(100% - 30px),#0000)}
+}
 .dj-find-btn{background:none}
 .dj-qopen{height:28px;border-radius:4px}
 .sources{gap:0;border:0}
