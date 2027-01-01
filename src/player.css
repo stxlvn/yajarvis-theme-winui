@@ -123,10 +123,19 @@ input[type=range]:disabled{opacity:.4}
 /* ---------- страница «Плеер»: источники и очередь ---------- */
 .dj-tree,.dj-detail,.dj-qbar{border:1px solid var(--w-cst);border-radius:8px;background:var(--w-cb) padding-box}
 .dj-tree{padding:8px 4px}
-.dj-filter{height:32px;margin:0 4px 8px;padding:0 10px;gap:8px;border:1px solid var(--w-st);border-bottom-color:var(--w-sst);border-radius:4px;background:var(--w-c1) padding-box;color:var(--w-t2)}
-.dj-filter:focus-within{border-bottom-color:var(--w-acc);box-shadow:inset 0 -1px 0 var(--w-acc)}
-.dj-filter :is(.dj-filter-ic,.dj-clear) .ic{width:14px;height:14px}
-.dj-filter input{font-size:14px}
+:is(.dj-filter,.dj-detail [class*="ield_"]){height:32px;padding:0 10px;gap:8px;border:1px solid var(--w-st);border-bottom-color:var(--w-sst);border-radius:4px;background:var(--w-c1) padding-box;color:var(--w-t2)}
+:is(.dj-filter,.dj-detail [class*="ield_"]):focus-within{border-bottom-color:var(--w-acc);box-shadow:inset 0 -1px 0 var(--w-acc)}
+:is(.dj-filter,.dj-detail [class*="ield_"]) .ic{width:14px;height:14px}
+.dj-filter{margin:0 4px 8px}
+/* Поле со значком внутри — одно целое: фон и фокус у рамки, у самого поля их нет. */
+.dj-detail [class*="ield_"] input:not(#m){height:100%;min-height:0;padding:0;border:0;background:none;box-shadow:none}
+.dj-filter input,.dj-detail [class*="ield_"] input:not(#m){font-size:14px}
+[class*="_toggleChip_"]{height:32px}
+[class*="_toggleChip_"][class*="_sort_"]:not([class*="_musicSort_"]){width:32px;padding:0}
+[class*="_suggestList_"]{top:calc(100% + 4px)}
+[class*="_suggestItem_"]{width:calc(100% - 8px)}
+[class*="_popup_"] select:not([size]){height:32px}
+[class*="_popup_"] footer{margin:0 -20px -20px;padding:20px;border-radius:0 0 8px 8px}
 .dj-lbl{padding:12px 16px 4px;color:var(--w-t2);font-size:12px;line-height:16px;text-transform:none}
 .dj-item{position:relative;width:auto;min-height:36px;margin:2px 4px;padding:0 12px;gap:12px;border-radius:4px;color:var(--w-t1);font-size:14px}
 .dj-item .dj-ico{opacity:1}
@@ -134,6 +143,13 @@ input[type=range]:disabled{opacity:.4}
 .dj-item:is(:hover,.on){background:var(--w-s2);color:var(--w-t1)}
 .dj-item.on::before{content:"";position:absolute;left:0;top:calc(50% - 8px);width:3px;height:16px;border-radius:2px;background:var(--w-acc)}
 .dj-item small,.dj-item.on small{color:var(--w-t2)}
+/* Панель режет список по краю: даём место кольцу выбора и теням. Названия важнее исполнителя и сервиса — первыми сокращаются они. */
+.dj-detail .dj-pane:not(#player-queue){margin:-6px -12px;padding:6px 12px}
+.dj-item small{flex-shrink:99999;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dj-name{flex:1 1 auto}
+.dj-qchip span{flex-shrink:99999}
+/* Длинный список уходит под мягкий переход, а не обрывается посреди строки. */
+:is(.dj-tree,.dj-pane:not(#player-queue,:has(.wave-stage)))::after{content:"";display:block;flex:none;position:sticky;z-index:1;bottom:-10px;height:30px;background:linear-gradient(transparent,var(--card) 80%);pointer-events:none}
 .dj-find-btn{background:none}
 .dj-qopen{height:28px;border-radius:4px}
 .sources{gap:0;border:0}
@@ -142,4 +158,10 @@ input[type=range]:disabled{opacity:.4}
 #player-queue [class*="_row_"]{border-radius:4px}
 #player-queue [class*="_row_"][class*="_current_"]{background:var(--w-s2);color:var(--w-acct)}
 #player-queue [class*="_image_"]{border-radius:4px;background:var(--w-raise)}
-#player-queue [class*="_field_"]{border-radius:4px}
+/* На узком экране в полосе «Далее» — один трек, зато с названием. */
+@media (max-width:640px) {
+  .dj-qchip ~ .dj-qchip{display:none}
+}
+@media (min-width:861px) {
+  .dj-detail .dj-pane:not(#player-queue){height:calc(100% + 12px)}
+}

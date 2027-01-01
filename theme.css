@@ -15,13 +15,13 @@ html:not(#m#m){--w-ease:cubic-bezier(0,0,0,1);--w-mica:color-mix(in srgb,var(--w
 :not(#m#m) :is(.muted,.sub,.note,small,.notice) a{color:var(--w-acct)}
 :not(#m#m) .err{color:var(--w-bad)}
 :not(#m#m) ::placeholder{color:var(--w-t2)}
-:not(#m#m) .btn{min-height:32px;height:auto;padding:4px 11px 5px;gap:8px;border:1px solid var(--w-st);border-top-color:var(--w-stop);border-bottom-color:var(--w-sbot);border-radius:4px;background:var(--w-c1) padding-box;color:var(--w-t1);font-size:14px;line-height:20px;box-shadow:none;filter:none;transform:none;transition:background-color .083s,color .083s}
-:not(#m#m) .btn .ic{width:16px;height:16px}
-:not(#m#m) .btn:hover{background:var(--w-c2) padding-box;border-color:var(--w-stop) var(--w-st) var(--w-sbot);color:var(--w-t1);filter:none}
-:not(#m#m) .btn:active{background:var(--w-c3) padding-box;border-color:var(--w-st);color:var(--w-t2);transform:none}
-:not(#m#m) .btn.primary,:not(#m#m) .btn.primary.save{border-color:var(--w-st);border-bottom-color:var(--w-onst);background:var(--w-acc);color:var(--w-onacc);box-shadow:none}
-:not(#m#m) .btn.primary:hover{background:color-mix(in srgb,var(--w-acc) 90%,#0000);border-color:var(--w-st) var(--w-st) var(--w-onst);color:var(--w-onacc);filter:none}
-:not(#m#m) .btn.primary:active{background:color-mix(in srgb,var(--w-acc) 80%,#0000);color:color-mix(in srgb,var(--w-onacc) 65%,#0000)}
+:not(#m#m) :is(.btn,[class*=_actionBtn_]){min-height:32px;height:auto;padding:4px 11px 5px;gap:8px;border:1px solid var(--w-st);border-top-color:var(--w-stop);border-bottom-color:var(--w-sbot);border-radius:4px;background:var(--w-c1) padding-box;color:var(--w-t1);font-size:14px;line-height:20px;box-shadow:none;filter:none;transform:none;transition:background-color .083s,color .083s}
+:not(#m#m) :is(.btn,[class*=_actionBtn_]) .ic{width:16px;height:16px}
+:not(#m#m) :is(.btn,[class*=_actionBtn_]):hover{background:var(--w-c2) padding-box;border-color:var(--w-stop) var(--w-st) var(--w-sbot);color:var(--w-t1);filter:none}
+:not(#m#m) :is(.btn,[class*=_actionBtn_]):active{background:var(--w-c3) padding-box;border-color:var(--w-st);color:var(--w-t2);transform:none}
+:not(#m#m) :is(.btn.primary,[class*=_actionPrimary_]),:not(#m#m) .btn.primary.save{border-color:var(--w-st);border-bottom-color:var(--w-onst);background:var(--w-acc);color:var(--w-onacc);box-shadow:none}
+:not(#m#m) :is(.btn.primary,[class*=_actionPrimary_]):hover{background:color-mix(in srgb,var(--w-acc) 90%,#0000);border-color:var(--w-st) var(--w-st) var(--w-onst);color:var(--w-onacc);filter:none}
+:not(#m#m) :is(.btn.primary,[class*=_actionPrimary_]):active{background:color-mix(in srgb,var(--w-acc) 80%,#0000);color:color-mix(in srgb,var(--w-onacc) 65%,#0000)}
 :not(#m#m) .btn.ghost{border-color:#0000;background:none;color:var(--w-acct)}
 :not(#m#m) .btn.ghost:hover{background:var(--w-s2);border-color:#0000;color:var(--w-acct)}
 :not(#m#m) .btn.ghost:active{background:var(--w-s3)}
@@ -29,7 +29,7 @@ html:not(#m#m){--w-ease:cubic-bezier(0,0,0,1);--w-mica:color-mix(in srgb,var(--w
 :not(#m#m) .btn.danger:hover{color:var(--w-bad)}
 :not(#m#m) .btn.sm{min-height:28px;padding:2px 11px 3px;border-radius:4px;font-size:14px}
 :not(#m#m) .btn.sm .ic{width:16px;height:16px}
-:not(#m#m) .btn:disabled,:not(#m#m) .btn.primary:disabled,:not(#m#m) .btn.primary.save:disabled{opacity:1;background:var(--w-cd);border-color:var(--w-st);color:var(--w-td)}
+:not(#m#m) :is(.btn,[class*=_actionBtn_]):disabled,:not(#m#m) .btn.primary:disabled,:not(#m#m) .btn.primary.save:disabled{opacity:1;background:var(--w-cd);border-color:var(--w-st);color:var(--w-td)}
 :not(#m#m) .btn.ghost:disabled{background:none;border-color:#0000}
 :not(#m#m) :is(.close,.temp .btn,.own .btn:has(.ic),.hw-n-form .btn).btn{width:32px;padding:0;color:var(--w-t1)}
 :not(#m#m) .ib,:not(#m#m) .rb,:not(#m#m) .cbtn{border:0;border-radius:4px;background:none;color:var(--w-t1);box-shadow:none;transform:none;filter:none;transition:background-color .083s}
@@ -138,9 +138,9 @@ html:not(#m#m){--w-ease:cubic-bezier(0,0,0,1);--w-mica:color-mix(in srgb,var(--w
 :not(#m#m) .toast.bad{background:var(--w-badb);color:var(--w-t1)}
 :not(#m#m) .panel-tip{border:1px solid var(--w-sfl);border-radius:4px;background:var(--w-acr);color:var(--w-t1);padding:6px 9px 8px;font:400 12px/16px var(--sans);box-shadow:var(--w-e1);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px)}
 :not(#m#m) .tip{border-color:var(--w-sst);color:var(--w-t2)}
-:not(#m#m) .sm-panel{padding:2px 0;border:1px solid var(--w-sfl);border-radius:8px;background:var(--w-acr);box-shadow:var(--w-e2);-webkit-backdrop-filter:blur(30px) saturate(1.25);backdrop-filter:blur(30px) saturate(1.25)}
-:not(#m#m) .sm-panel .sm-opt{position:relative;width:auto;min-height:32px;margin:2px 4px;padding:4px 11px;gap:8px;border-radius:4px;color:var(--w-t1);font-size:14px}
-:not(#m#m) .sm-panel .sm-opt[data-active]{background:var(--w-s2)}
+:not(#m#m) :is(.sm-panel,[class*=_suggestList_]){padding:2px 0;border:1px solid var(--w-sfl);border-radius:8px;background:var(--w-acr);box-shadow:var(--w-e2);-webkit-backdrop-filter:blur(30px) saturate(1.25);backdrop-filter:blur(30px) saturate(1.25)}
+:not(#m#m) :is(.sm-panel .sm-opt,[class*=_suggestItem_]){position:relative;width:auto;min-height:32px;margin:2px 4px;padding:4px 11px;gap:8px;border-radius:4px;color:var(--w-t1);font-size:14px}
+:not(#m#m) :is(.sm-panel .sm-opt[data-active],[class*=_suggestItem_]:hover,[class*=_suggestActive_]){background:var(--w-s2)}
 :not(#m#m) .sm-panel .sm-opt[aria-selected=true]{background:var(--w-s2);color:var(--w-t1)}
 :not(#m#m) .sm-panel .sm-opt[aria-selected=true]::before{content:"";position:absolute;left:0;top:calc(50% - 8px);width:3px;height:16px;border-radius:2px;background:var(--w-acc)}
 :not(#m#m) .sm-panel .sm-tick{display:none}
@@ -168,9 +168,9 @@ html:not(#m#m){--w-ease:cubic-bezier(0,0,0,1);--w-mica:color-mix(in srgb,var(--w
 :not(#m#m) progress.bar::-webkit-progress-bar{background:var(--w-a4)}
 :not(#m#m) progress.bar::-webkit-progress-value{background:var(--w-acc)}
 :not(#m#m) .spin{border-width:3px;width:20px;height:20px;border-color:#0000;border-top-color:var(--w-acc);border-right-color:var(--w-acc)}
-:not(#m#m) .chip,:not(#m#m) :is(.fchip,.vosk-pill,.flt-btn),:not(#m#m) .plg-cat,:not(#m#m) .dj-qchip,:not(#m#m) .person-chip,:not(#m#m) .op-chip{height:28px;display:inline-flex;align-items:center;padding:0 11px;border:1px solid var(--w-st);border-top-color:var(--w-stop);border-bottom-color:var(--w-sbot);border-radius:4px;background:var(--w-c1) padding-box;color:var(--w-t1);font-size:14px}
-:not(#m#m) :is(.fchip,.plg-cat,.person-chip,.op-chip):hover{border-color:var(--w-stop) var(--w-st) var(--w-sbot);background:var(--w-c2) padding-box;color:var(--w-t1)}
-:not(#m#m) :is(.fchip,.flt-btn,.plg-cat,.person-chip).on,:not(#m#m) .op-chip.active{border-color:var(--w-st);background:var(--w-acc);color:var(--w-onacc)}
+:not(#m#m) .chip,:not(#m#m) :is([class*=_toggleChip_],[class*=_ytChip_]),:not(#m#m) :is(.fchip,.vosk-pill,.flt-btn),:not(#m#m) .plg-cat,:not(#m#m) .dj-qchip,:not(#m#m) .person-chip,:not(#m#m) .op-chip{height:28px;display:inline-flex;align-items:center;padding:0 11px;border:1px solid var(--w-st);border-top-color:var(--w-stop);border-bottom-color:var(--w-sbot);border-radius:4px;background:var(--w-c1) padding-box;color:var(--w-t1);font-size:14px}
+:not(#m#m) :is(.fchip,.plg-cat,.person-chip,.op-chip,:is([class*=_toggleChip_],[class*=_ytChip_])):hover{border-color:var(--w-stop) var(--w-st) var(--w-sbot);background:var(--w-c2) padding-box;color:var(--w-t1)}
+:not(#m#m) :is(.fchip,.flt-btn,.plg-cat,.person-chip).on,:not(#m#m) .op-chip.active,:not(#m#m) :is([class*=_toggleChip_],[class*=_ytChip_])[class*=_on_]{border-color:var(--w-st);background:var(--w-acc);color:var(--w-onacc)}
 :not(#m#m) :is(.fchip,.flt-btn,.plg-cat).on *{color:inherit}
 :not(#m#m) .badge{border-radius:4px}
 :not(#m#m) #view [data-new]::after{background:var(--w-acc);color:var(--w-onacc)}
@@ -277,6 +277,7 @@ html:not(#m#m){--w-ease:cubic-bezier(0,0,0,1);--w-mica:color-mix(in srgb,var(--w
 :not(#m#m) .ek-pill.ok{background:var(--w-okb)}
 :not(#m#m) .ek-pill.warn{background:var(--w-warnb)}
 :not(#m#m) .cn-vpn small{margin:0;padding:0}
+:not(#m#m) .what small{white-space:normal}
 @media (max-width:860px){:not(#m#m) .btn{min-height:36px}
 :not(#m#m) .btn.sm{min-height:32px}
 :not(#m#m) :is(input:not([type=checkbox],[type=radio],[type=range],[type=color],[type=file],[type=search]),select:not([size])){min-height:36px;font-size:16px}
@@ -502,10 +503,18 @@ html:not(#m#m){--w-ease:cubic-bezier(0,0,0,1);--w-mica:color-mix(in srgb,var(--w
 :not(#m#m) #plh [class*=_actions_] .cbtn .ic{width:16px;height:16px}}
 :not(#m#m) .dj-tree,:not(#m#m) .dj-detail,:not(#m#m) .dj-qbar{border:1px solid var(--w-cst);border-radius:8px;background:var(--w-cb) padding-box}
 :not(#m#m) .dj-tree{padding:8px 4px}
-:not(#m#m) .dj-filter{height:32px;margin:0 4px 8px;padding:0 10px;gap:8px;border:1px solid var(--w-st);border-bottom-color:var(--w-sst);border-radius:4px;background:var(--w-c1) padding-box;color:var(--w-t2)}
-:not(#m#m) .dj-filter:focus-within{border-bottom-color:var(--w-acc);box-shadow:inset 0 -1px 0 var(--w-acc)}
-:not(#m#m) .dj-filter :is(.dj-filter-ic,.dj-clear) .ic{width:14px;height:14px}
-:not(#m#m) .dj-filter input{font-size:14px}
+:not(#m#m) :is(.dj-filter,.dj-detail [class*=ield_]){height:32px;padding:0 10px;gap:8px;border:1px solid var(--w-st);border-bottom-color:var(--w-sst);border-radius:4px;background:var(--w-c1) padding-box;color:var(--w-t2)}
+:not(#m#m) :is(.dj-filter,.dj-detail [class*=ield_]):focus-within{border-bottom-color:var(--w-acc);box-shadow:inset 0 -1px 0 var(--w-acc)}
+:not(#m#m) :is(.dj-filter,.dj-detail [class*=ield_]) .ic{width:14px;height:14px}
+:not(#m#m) .dj-filter{margin:0 4px 8px}
+:not(#m#m) .dj-detail [class*=ield_] input:not(#m){height:100%;min-height:0;padding:0;border:0;background:none;box-shadow:none}
+:not(#m#m) .dj-filter input,:not(#m#m) .dj-detail [class*=ield_] input:not(#m){font-size:14px}
+:not(#m#m) [class*=_toggleChip_]{height:32px}
+:not(#m#m) [class*=_toggleChip_][class*=_sort_]:not([class*=_musicSort_]){width:32px;padding:0}
+:not(#m#m) [class*=_suggestList_]{top:calc(100% + 4px)}
+:not(#m#m) [class*=_suggestItem_]{width:calc(100% - 8px)}
+:not(#m#m) [class*=_popup_] select:not([size]){height:32px}
+:not(#m#m) [class*=_popup_] footer{margin:0 -20px -20px;padding:20px;border-radius:0 0 8px 8px}
 :not(#m#m) .dj-lbl{padding:12px 16px 4px;color:var(--w-t2);font-size:12px;line-height:16px;text-transform:none}
 :not(#m#m) .dj-item{position:relative;width:auto;min-height:36px;margin:2px 4px;padding:0 12px;gap:12px;border-radius:4px;color:var(--w-t1);font-size:14px}
 :not(#m#m) .dj-item .dj-ico{opacity:1}
@@ -513,6 +522,11 @@ html:not(#m#m){--w-ease:cubic-bezier(0,0,0,1);--w-mica:color-mix(in srgb,var(--w
 :not(#m#m) .dj-item:is(:hover,.on){background:var(--w-s2);color:var(--w-t1)}
 :not(#m#m) .dj-item.on::before{content:"";position:absolute;left:0;top:calc(50% - 8px);width:3px;height:16px;border-radius:2px;background:var(--w-acc)}
 :not(#m#m) .dj-item small,:not(#m#m) .dj-item.on small{color:var(--w-t2)}
+:not(#m#m) .dj-detail .dj-pane:not(#player-queue){margin:-6px -12px;padding:6px 12px}
+:not(#m#m) .dj-item small{flex-shrink:99999;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+:not(#m#m) .dj-name{flex:1 1 auto}
+:not(#m#m) .dj-qchip span{flex-shrink:99999}
+:not(#m#m) :is(.dj-tree,.dj-pane:not(#player-queue,:has(.wave-stage)))::after{content:"";display:block;flex:none;position:sticky;z-index:1;bottom:-10px;height:30px;background:linear-gradient(#0000,var(--card) 80%);pointer-events:none}
 :not(#m#m) .dj-find-btn{background:none}
 :not(#m#m) .dj-qopen{height:28px;border-radius:4px}
 :not(#m#m) .sources{gap:0;border:0}
@@ -521,4 +535,5 @@ html:not(#m#m){--w-ease:cubic-bezier(0,0,0,1);--w-mica:color-mix(in srgb,var(--w
 :not(#m#m) #player-queue [class*=_row_]{border-radius:4px}
 :not(#m#m) #player-queue [class*=_row_][class*=_current_]{background:var(--w-s2);color:var(--w-acct)}
 :not(#m#m) #player-queue [class*=_image_]{border-radius:4px;background:var(--w-raise)}
-:not(#m#m) #player-queue [class*=_field_]{border-radius:4px}
+@media (max-width:640px){:not(#m#m) .dj-qchip ~ .dj-qchip{display:none}}
+@media (min-width:861px){:not(#m#m) .dj-detail .dj-pane:not(#player-queue){height:calc(100% + 12px)}}
