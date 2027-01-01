@@ -15,6 +15,8 @@ body::before{display:none}
 h1{font-size:28px;line-height:36px}
 :is(h2,h3){font-size:14px;line-height:20px}
 :focus-visible{outline:2px solid var(--w-focus);outline-offset:1px;border-radius:4px}
+/* У полей поиска рамку показывает вся строка, у плиток умного дома — плитка. */
+:is(input:not([type=checkbox],[type=radio],[type=range],[type=file],[type=color]),.hit):focus-visible{outline:none}
 :is(.card,.sec,.np,.kpi,.tg)::after{display:none}
 :is(.muted,.note,.sub,.tg-st,.np-artist){color:var(--w-t2)}
 :is(.muted,.sub,.note,small,.notice) a{color:var(--w-acct)}

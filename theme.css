@@ -10,6 +10,7 @@ html:not(#m#m){--w-ease:cubic-bezier(0,0,0,1);--w-mica:color-mix(in srgb,var(--w
 :not(#m#m) h1{font-size:28px;line-height:36px}
 :not(#m#m) :is(h2,h3){font-size:14px;line-height:20px}
 :not(#m#m) :focus-visible{outline:2px solid var(--w-focus);outline-offset:1px;border-radius:4px}
+:not(#m#m) :is(input:not([type=checkbox],[type=radio],[type=range],[type=file],[type=color]),.hit):focus-visible{outline:none}
 :not(#m#m) :is(.card,.sec,.np,.kpi,.tg)::after{display:none}
 :not(#m#m) :is(.muted,.note,.sub,.tg-st,.np-artist){color:var(--w-t2)}
 :not(#m#m) :is(.muted,.sub,.note,small,.notice) a{color:var(--w-acct)}
