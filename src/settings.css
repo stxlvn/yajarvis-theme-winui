@@ -25,7 +25,9 @@
 #view.settings-list .sec-h p{color:var(--w-t2);font-size:12px;line-height:16px}
 #view.settings-list .sec{gap:6px}
 #view.settings-list .sec > .sec-b:not(:has(.sec)){display:flex;gap:4px;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
-#view.settings-list .sec > .sec-b:not(:has(.sec)) > :not(.hidden,[hidden],dialog,.err:empty,ul),.sec-b > ul > li{min-height:68px;margin:0;padding:12px 16px;border:1px solid var(--w-cst);border-radius:4px;background:var(--w-tile) padding-box;align-content:center}
+#view.settings-list .sec > .sec-b:not(:has(.sec)) > :not(.hidden,[hidden],dialog,.err:empty,audio,ul,.btn),.sec-b > ul > li{min-height:68px;margin:0;padding:12px 16px;border:1px solid var(--w-cst);border-radius:4px;background:var(--w-tile) padding-box;align-content:center}
+#view.settings-list .sec > .sec-b:not(:has(.sec)) > ol:not(.err:empty){padding-left:38px}
+#view.settings-list .sec > .sec-b > .btn{justify-self:start;margin:4px 0}
 #view.settings-list .sec-b > ul{display:grid;gap:4px;margin:0;padding:0}
 #view.settings-list .sec-b > :is(.note,.muted,.err,p,a.btn){min-height:48px;color:var(--w-t2);font-size:12px;line-height:16px}
 #view.settings-list .sec-b > a.btn{justify-content:flex-start;color:var(--w-acct);font-size:14px}
@@ -113,7 +115,7 @@ p.note.bad{margin-bottom:12px}
   .preferences .pref-row a .ic{width:20px;height:20px}
   .preferences .pref-row > .ic{margin-right:16px;width:12px;height:12px;color:var(--w-t2)}
   .preferences .pref-search{height:36px}
-  #view.settings-list .sec > .sec-b:not(:has(.sec)) > :not(.hidden,[hidden],dialog,.err:empty,ul){min-height:60px}
+  #view.settings-list .sec > .sec-b:not(:has(.sec)) > :not(.hidden,[hidden],dialog,.err:empty,audio,ul,.btn){min-height:60px}
   #view.settings-list :is(select:not([size]),input[type=text],input[type=password],input[type=url],input[type=number],input[type=time]){height:36px;min-height:36px;font-size:16px}
   .me-group input[type=text]{font-size:14px}
 }
@@ -139,3 +141,5 @@ p.note.bad{margin-bottom:12px}
   .app .view h1{font-size:22px;line-height:28px}
   .device-status{padding:0 8px;gap:6px;font-size:12px}
 }
+/* Метки проверки записей: на телефоне переносятся, а не обрезаются. */
+#view :is([class*="_head_"]:has(> [class*="_guess_"]),[class*="_metaRow_"]){height:auto;flex-wrap:wrap;overflow:visible}
