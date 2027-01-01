@@ -27,7 +27,8 @@ input[type=range]:disabled{opacity:.4}
 /* Без «повтора» справа пусто: держим главную кнопку по центру. */
 #plh:not([data-state=idle],[data-state=loading]) [class*="_controls_"]:not(:has(#pl-repeat))::after{content:"";width:40px}
 :is(.music-panel .np .controls,#plh [class*="_controls_"]) .cbtn{flex:none;width:40px;height:40px;margin:0;border-radius:4px}
-:is(#np-toggle,#pl-toggle):not(#m),.cbtn.big{width:48px;height:48px;margin:0 4px;border:2px solid transparent;border-radius:50%;background:linear-gradient(var(--w-ring,var(--w-card)) 0 0) padding-box,linear-gradient(135deg,var(--w-acc),var(--w-ring2)) border-box;color:var(--w-t1);box-shadow:none;opacity:1;filter:none}
+/* Ширина идёт за высотой: в низких виджетах панель ужимает кнопки сама, и круг не должен стать овалом. */
+:is(#np-toggle,#pl-toggle):not(#m),.cbtn.big{width:auto;aspect-ratio:1;height:48px;margin:0 4px;border:2px solid transparent;border-radius:50%;background:linear-gradient(var(--w-ring,var(--w-card)) 0 0) padding-box,linear-gradient(135deg,var(--w-acc),var(--w-ring2)) border-box;color:var(--w-t1);box-shadow:none;opacity:1;filter:none}
 :is(#np-toggle,#pl-toggle):not(#m):hover,.cbtn.big:hover{border:2px solid transparent;background:linear-gradient(var(--w-raise2) 0 0) padding-box,linear-gradient(135deg,var(--w-acc),var(--w-ring2)) border-box;color:var(--w-t1);filter:none}
 :is(#np-toggle,#pl-toggle):not(#m):active,.cbtn.big:active{color:var(--w-t2);transform:none}
 :is(#np-toggle,#pl-toggle):not(#m) .ic{width:20px;height:20px}
@@ -70,7 +71,7 @@ input[type=range]:disabled{opacity:.4}
 }
 @media (min-width:861px) and (max-height:800px) {
   .dashboard .music-panel .np{padding:12px 16px;gap:4px}
-  #np-toggle:not(#m){width:40px;height:40px}
+  #np-toggle:not(#m){height:40px}
   .music-panel :is(.progress,#np-vol) .jelly{height:28px}
 }
 /* Низкий виджет. */
