@@ -1,0 +1,12 @@
+{
+ "home":"home","grid":"grid","music":"music-note-2","tune":"settings","plus":"add","minus":"subtract","x":"dismiss","search":"search",
+ "right":"chevron-right","left":"chevron-left","up":"chevron-up","down":"chevron-down","edit":"edit","trash":"delete",
+ "play":"play+","pause":"pause+","stop":"stop+","skip":"next+","prev":"previous+","link":"link","speaker":"speaker-1","voice":"speaker-2","mute":"speaker-mute",
+ "done":"checkmark-circle","todo":"circle","mic":"mic","read":"checkmark*","sent":"checkmark","check":"checkmark","send":"send","repeat":"arrow-repeat-all","shuffle":"arrow-shuffle",
+ "radio":"live","ext":"open","book":"book-open","video":"video","bluetooth":"bluetooth","full":"full-screen-maximize","shield":"shield","cloud":"cloud","wifi":"wifi-1",
+ "clock":"clock","sun":"weather-sunny","moon":"weather-moon","puzzle":"apps-add-in","upload":"arrow-upload","download":"arrow-download","bolt":"flash","heart":"heart=","refresh":"arrow-clockwise",
+ "list":"text-bullet-list-ltr","telegram":"send","terminal":"window-console","logout":"sign-out","pin":"pin=","eye":"eye","eyeOff":"eye-off","palette":"color","grip":"re-order-dots-vertical",
+ "users":"people","bulb":"lightbulb","main":"lightbulb-filament","thermo":"temperature","fan":"weather-squalls","drop":"drop","plug":"plug-disconnected","blinds":"line-horizontal-5","vacuum":"bot","tv":"tv",
+ "lock":"lock-closed","camera":"camera","gauge":"top-speed","door":"door","motion":"person-walking","dots":"more-horizontal","gear":"settings","sunrise":"weather-sunny-low","sensor":"pulse",
+ "arrowDown":"arrow-down","sliders":"options","sparkles":"sparkle","coffee":"drink-coffee","washer":"washer","paw":"animal-paw-print","plant":"plant-ragweed","monitor":"desktop","battery":"battery-10","folder":"folder"
+}

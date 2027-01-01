@@ -1,0 +1,141 @@
+/* ---------- окно настроек: как «Параметры» Windows, всё лежит прямо на Mica ---------- */
+.settings-frame.overlay{border:1px solid var(--w-sfd);border-radius:8px;background:var(--w-mica);box-shadow:var(--w-e3);--radius:4px}
+.overlay .preferences{padding:0 4px 12px;border:0;background:none}
+.preferences-head{border:0;font-size:14px}
+.preferences .pref-search{height:32px;padding:0 10px;gap:8px;border:1px solid var(--w-st);border-bottom-color:var(--w-sst);border-radius:4px;background:var(--w-c1) padding-box;color:var(--w-t2)}
+.overlay .preferences .pref-search{margin-inline:12px;background:var(--w-raise);box-shadow:0 0 0 12px var(--w-mica)}
+.preferences .pref-search .ic{width:16px;height:16px}
+.preferences .pref-search:focus-within{border-bottom-color:var(--w-acc);box-shadow:inset 0 -1px 0 var(--w-acc)}
+.overlay .preferences .pref-search:focus-within{box-shadow:inset 0 -1px 0 var(--w-acc),0 0 0 12px var(--w-mica)}
+.preferences input[type=search]{font-size:14px}
+.preferences h3{margin:14px 16px 4px;color:var(--w-t2);font-size:12px;line-height:16px;--w:400}
+.pref-row{position:relative;margin:2px 4px;border-radius:4px}
+.pref-row a{min-height:36px;padding:0 4px 0 12px;gap:12px;color:var(--w-t1);font-size:14px;line-height:20px}
+.pref-row a .ic{width:16px;height:16px}
+.pref-row:is(:hover,:focus-within),.pref-row.chosen{background:var(--w-s2)}
+.pref-row.chosen :is(a,.pin-section),.preferences a.on .ic{color:var(--w-t1)}
+.pin-section{width:28px;height:28px;margin-right:4px;border-radius:4px}
+.menu-edit{min-height:36px;margin-inline:4px;padding:0 12px;gap:12px;border-radius:4px;font-size:14px;white-space:nowrap}
+.menu-edit .ic{width:16px;height:16px}
+
+/* ---------- строки настроек: SettingsCard, 68, отступ 16, через 4 ---------- */
+#view.settings-list h1{font-size:28px;line-height:36px;--w:600}
+#view.settings-list :is(.sec-h h2,.cn-gh h2,.pref-title){color:var(--w-t1);font-size:14px;line-height:20px;--w:600}
+#view.settings-list .sec-h{padding-inline:1px}
+#view.settings-list .sec-h p{color:var(--w-t2);font-size:12px;line-height:16px}
+#view.settings-list .sec{gap:6px}
+#view.settings-list .sec > .sec-b:not(:has(.sec)){display:flex;gap:4px;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+#view.settings-list .sec > .sec-b:not(:has(.sec)) > :not(.hidden,[hidden],dialog,.err:empty,ul),.sec-b > ul > li{min-height:68px;margin:0;padding:12px 16px;border:1px solid var(--w-cst);border-radius:4px;background:var(--w-tile) padding-box;align-content:center}
+#view.settings-list .sec-b > ul{display:grid;gap:4px;margin:0;padding:0}
+#view.settings-list .sec-b > :is(.note,.muted,.err,p,a.btn){min-height:48px;color:var(--w-t2);font-size:12px;line-height:16px}
+#view.settings-list .sec-b > a.btn{justify-content:flex-start;color:var(--w-acct);font-size:14px}
+#view.settings-list .sec-b > .f > :is(label,.lbl):first-child,#view.settings-list .sec-b > .sw,#view .vgroup .gh{margin:0;color:var(--w-t1);font-size:14px;line-height:20px;--w:400}
+#view.settings-list .sec-b > .f > :is(small,.muted,.note,.err){font-size:12px;line-height:16px}
+#view.settings-list .f .val{color:var(--w-t1);font-size:14px}
+#view.settings-list :is(.cat-t b,.hw-set-text b,[class*="_prefCopy_"] b,.cx-row-t b,:is(.st-text,.hu-t,[class*="_info_"],.sec-b > ul) b,.cue strong,[class*="_wakeTitle_"]){font-size:14px;line-height:20px;--w:400}
+#view.settings-list :is(.cat-t small,.hw-set-text small,[class*="_prefCopy_"] small,.cx-row-t small,:is(.st-text,.hu-t,[class*="_info_"],.sec-b > ul,.cue) small){color:var(--w-t2);font-size:12px;line-height:16px}
+#view.settings-list :is(select:not([size]),input[type=text],input[type=password],input[type=url],input[type=number],input[type=time]){height:32px;min-height:32px}
+#view.settings-list .cat-row{gap:16px}
+#view.settings-list .cat-ic:not(:has(img,canvas)){width:32px;height:32px;border:0;border-radius:4px;background:none;color:var(--w-t1)}
+#view.settings-list .cat-ic.installed:not(:has(img,canvas)){background:none;color:var(--w-acct);box-shadow:none}
+#view.settings-list .cat-ic .ic{width:20px;height:20px}
+#view.settings-list .hw-set-ctl .ib{width:32px;height:32px}
+.cue .listen svg{width:32px;height:32px;padding:8px;border-radius:4px;background:var(--w-c1);color:var(--w-t1)}
+/* Список внутри строки: выбор показывает переключатель. */
+.gm-list,.voice-list,.fact-list{gap:0}
+#view.settings-list :is([class*="_wakeItem_"],.gm-item,.voice-row,.fact-row){width:100%;padding:8px 0;border:0;border-radius:0;background:none;box-shadow:none}
+.gm-item{align-items:center;justify-content:space-between}
+.sec-b > .fold-card > summary{min-height:40px;padding:0}
+.sec-b > .fold-card > summary h2{--w:400}
+.sec-b > .fold-card > .fold-body{padding:8px 0 4px}
+p.note.bad{margin-bottom:12px}
+
+/* Поиск на страницах. */
+#view :is(.cat-search,.service-search,.cx-search),#view [class*="_search_"]:not(dialog *){height:32px;min-height:32px;padding:0 10px;gap:8px;border:1px solid var(--w-st);border-bottom-color:var(--w-sst);border-radius:4px;background:var(--w-c1) padding-box;box-shadow:none}
+#view :is(.cat-search,.service-search,.cx-search):focus-within,#view [class*="_search_"]:not(dialog *):focus-within{border-bottom-color:var(--w-acc);box-shadow:inset 0 -1px 0 var(--w-acc)}
+#view :is(.cat-search,.service-search,.cx-search) .ic{position:static;width:16px;height:16px}
+#view :is(.cat-search,.service-search,.cx-search) input{height:28px;min-height:0;padding:0;border:0;background:none;box-shadow:none;font-size:14px}
+
+/* ---------- графики, логи, консоль, хранилище ---------- */
+#view.settings-list .card:not(dialog *){border:1px solid var(--w-cst);border-radius:4px;background:var(--w-tile) padding-box;box-shadow:none}
+#view.settings-list .card:not([data-surface],dialog *),#view .card[class*="_chartCard_"]{padding:16px}
+#view :is([class*="_health_"] [class*="_item_"],[class*="_value_"]) b{font-size:20px;line-height:28px;--w:600}
+#view [class*="_health_"] [class*="_grid_"]{gap:16px}
+#view [class*="_health_"] :is(span,small){font-size:12px;line-height:16px}
+#view [class*="_health_"] a{color:var(--w-acct)}
+#view [class*="_viewport_"]{background:var(--w-base2)}
+#view [class*="_qkey_"]{height:28px;border:1px solid var(--w-st);border-radius:4px;background:var(--w-c1);color:var(--w-t1)}
+#view [class*="_hostChip_"]{border-radius:4px}
+#view [class*="_dot_"][class*="_ok_"]{background:var(--w-ok);box-shadow:none}
+#view [class*="_dot_"][class*="_wait_"]{background:var(--w-warn);box-shadow:none}
+#view [class*="_dot_"][class*="_bad_"]{box-shadow:none}
+#view [class*="_tooltip_"]{border:1px solid var(--w-sfl);border-radius:4px;background:var(--w-dlg);color:var(--w-t1)}
+#view [class*="_toolbar_"] [class*="_search_"]{flex:1 0 100%}
+#view [class*="_toolbar_"] .sw{margin-right:auto}
+.st-bar{height:8px;border-radius:4px;background:var(--w-a4)}
+.st-bar .st-free{background:none}
+
+/* ---------- голос ассистента и окно голосов ---------- */
+.vgroup{display:grid;gap:8px}
+.voice[class*="_more_"]{width:auto;height:32px;padding:0 9px 0 11px;border:1px solid var(--w-st);border-top-color:var(--w-stop);border-bottom-color:var(--w-sbot);background:var(--w-c1) padding-box;color:var(--w-t1);font-size:14px}
+.voice[class*="_more_"]:hover{background:var(--w-c2) padding-box}
+.voice[class*="_more_"] b{--w:400}
+.voice[class*="_more_"] small{display:none}
+.voice[class*="_more_"] .ic{width:12px;height:12px}
+#view [class*="_catalog_"] [class*="_head_"]{background:var(--w-dlg)}
+#view [class*="_filterPanel_"]{padding:0;border:0;background:none}
+#view [class*="_catalog_"] [class*="_list_"]{gap:4px}
+#view [class*="_catalog_"] [class*="_row_"]{padding:10px 16px 10px 8px;gap:12px;border:1px solid var(--w-cst);border-radius:4px;background:var(--w-tile) padding-box}
+#view [class*="_catalog_"] [class*="_row_"][class*="_on_"]{border-color:var(--w-acc)}
+
+/* ---------- правка меню ---------- */
+.me-row{min-height:36px;border:0;border-radius:4px;padding-left:8px;--w:400}
+.me-row.drag{background:var(--w-s2);color:var(--w-t1);box-shadow:none}
+.me-row > .ic{width:16px;height:16px}
+.me-group input[type=text]{border-color:transparent;background:none;color:var(--w-t1);font:600 14px/20px var(--sans)}
+.me-list button{border-radius:4px}
+.me-pinpos .seg{padding:0}
+.me-pinpos .seg button{min-height:32px;padding:0 11px;font-size:14px}
+.me-pinpos .seg button.on::after{left:0;top:calc(50% - 8px);width:3px;height:16px;margin:0}
+
+@media (min-width:861px) {
+  .settings-frame.overlay{grid-template-columns:clamp(240px,22vw,280px) minmax(0,1fr)}
+  /* На странице ассистента панель не задаёт контейнер, и строки не раскладываются по ширине. */
+  .app .view[data-route^="p:"]{container-type:inline-size;--pref-ctl:340px}
+  .sec-b .upd-ctl{grid-row:1/span 3}
+  .vgroup{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
+  #view .ph-row > select{flex:none;width:auto;min-width:120px}
+}
+@media (max-width:860px) {
+  .preferences h3{margin:20px 1px 6px;color:var(--w-t1);font-size:14px;line-height:20px;--w:600}
+  .preferences .pref-row{margin:0 0 4px;border:1px solid var(--w-cst);border-radius:4px;background:var(--w-tile) padding-box}
+  .preferences .pref-row a{min-height:52px;padding:0 4px 0 16px;gap:16px}
+  .preferences .pref-row a .ic{width:20px;height:20px}
+  .preferences .pref-row > .ic{margin-right:16px;width:12px;height:12px;color:var(--w-t2)}
+  .preferences .pref-search{height:36px}
+  #view.settings-list .sec > .sec-b:not(:has(.sec)) > :not(.hidden,[hidden],dialog,.err:empty,ul){min-height:60px}
+  #view.settings-list :is(select:not([size]),input[type=text],input[type=password],input[type=url],input[type=number],input[type=time]){height:36px;min-height:36px;font-size:16px}
+  .me-group input[type=text]{font-size:14px}
+}
+/* Запас под широкие шрифты и узкие экраны. */
+#view.settings-list .cat-tools{grid-template-columns:minmax(200px,1fr)}
+@container (max-width:740px) {
+  #view.settings-list .cat-tools{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:680px) {
+  .app .view .overview-heading h1{font-size:clamp(20px,6.2vw,28px)}
+  .alarm-editor .rows .row{gap:8px;padding-inline:8px}
+  .schedule-sheet .rows .row{gap:8px;padding-inline:10px}
+  :is(.alarm-editor,.schedule-sheet) .rows select:not([size]){max-width:46%;padding:0 24px 0 8px;background-position:right 7px center,0 0;font-size:14px}
+  .schedule-sheet .rows select:not([size]){max-width:36%}
+  :is(.alarm-editor,.schedule-dialog) :is(.shifts,.presets) button{padding:0 8px}
+}
+@media (max-width:560px) {
+  #view [class*="_filterGroup_"] select{padding:0 24px 0 8px;background-position:right 7px center,0 0}
+  .sec-b > .f > form.ctl input[type=text]{flex:1;width:0}
+  .voice-row{flex-direction:row;align-items:center}
+}
+@media (max-width:365px) {
+  .app .view h1{font-size:22px;line-height:28px}
+  .device-status{padding:0 8px;gap:6px;font-size:12px}
+}

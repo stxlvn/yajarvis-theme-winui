@@ -1,0 +1,52 @@
+{
+  "id": "winui-dark",
+  "name": "WinUI, тёмная",
+  "author": "stxlvn",
+  "scheme": "dark",
+  "vars": {
+    "--bg0": "#202020",
+    "--bg": "#272727",
+    "--card": "#323232",
+    "--side-bg": "#202020",
+    "--chat-bg": "#323232",
+    "--soft": "#323232",
+    "--raise": "#3b3b3b",
+    "--raise2": "#454545",
+    "--fg": "#ffffff",
+    "--fg2": "#cfcfcf",
+    "--fg3": "#cfcfcf",
+    "--ink2": "#ffffff",
+    "--line": "#3f3f3f",
+    "--line2": "#3f3f3f",
+    "--line3": "#9a9a9a",
+    "--soft-line": "#3f3f3f",
+    "--acc": "#4cc2ff",
+    "--on-acc": "#000000",
+    "--acc-ink": "#4cc2ff",
+    "--acc-soft": "#2f4b5a",
+    "--ok": "#6ccb5f",
+    "--ok-soft": "#393d1b",
+    "--warn": "#fce100",
+    "--bad": "#ff99a4",
+    "--bad-soft": "#442726",
+    "--bg-glow": "rgb(0 0 0 / 0)",
+    "--radius": "8px"
+  },
+  "backdrop_blur": 0,
+  "bg_opacity": 0.28,
+  "font": "Open Sans",
+  "screenshots": [
+    "https://raw.githubusercontent.com/stxlvn/yajarvis-theme-winui/main/screenshots/dark-home.png",
+    "https://raw.githubusercontent.com/stxlvn/yajarvis-theme-winui/main/screenshots/dark-player.png",
+    "https://raw.githubusercontent.com/stxlvn/yajarvis-theme-winui/main/screenshots/dark-settings.png",
+    "https://raw.githubusercontent.com/stxlvn/yajarvis-theme-winui/main/screenshots/dark-voices.png",
+    "https://raw.githubusercontent.com/stxlvn/yajarvis-theme-winui/main/screenshots/dark-phone.png"
+  ],
+  "style": {
+    "controls_radius": 5,
+    "border": 1,
+    "shadow": "none",
+    "buttons": "flat",
+    "background": "plain"
+  }
+}

@@ -1,0 +1,39 @@
+WinUI для панели YaJarvis
+Copyright (c) 2027 stxlvn
+
+This product includes material from the projects below.
+
+- WinUI (https://github.com/microsoft/microsoft-ui-xaml)
+  Copyright (c) Microsoft Corporation. All rights reserved.
+  Used: colour, size, corner and stroke values, rewritten as CSS for the YaJarvis panel.
+
+- Windows Community Toolkit (https://github.com/CommunityToolkit/Windows)
+  Copyright (c) .NET Foundation and Contributors
+  Used: size and spacing values of the SettingsCard and Segmented controls, rewritten as CSS.
+
+- Fluent UI System Icons (https://github.com/microsoft/fluentui-system-icons)
+  Copyright (c) 2020 Microsoft Corporation
+  Used: the icons in src/icons.json. Changes: only the icons used by the panel are included; the double check mark
+  is assembled from two check marks; the heart and pin icons combine the outline and filled drawings in one SVG.
+
+- Open Sans (https://github.com/googlefonts/opensans)
+  Copyright 2020 The Open Sans Project Authors
+  Licensed under the SIL Open Font License, Version 1.1, see src/open-sans-OFL.txt; the MIT text below does not apply to it.
+  Used: src/open-sans.woff2. Changes: only Latin and Cyrillic characters, normal width, weights from 400 to 600.
+
+MIT License for the first three projects:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+The Segoe UI font is not included. This project is independent and is not affiliated with or endorsed by Microsoft or Yandex.

@@ -1,0 +1,144 @@
+/* ---------- ползунки: дорожка 4, ручка 20 с точкой внутри ---------- */
+.jelly{--dot:5px;height:32px}
+.jelly .j-track{top:calc(50% - 2px);height:4px;border-radius:2px;background:var(--w-strong);overflow:hidden}
+.jelly .j-fill{border-radius:2px;background:var(--w-acc);opacity:1}
+.jelly .j-goo{top:calc(50% - 80px);filter:none;opacity:1;clip-path:none;transition:none}
+.jelly :is(.j-drop,.j-label){display:none}
+.jelly .j-thumb{width:20px;height:20px;margin:1px 0 0 1px;border-radius:50%;background:radial-gradient(var(--w-acc) var(--dot),transparent calc(var(--dot) + .6px)),var(--w-solid);box-shadow:inset 0 0 0 1px var(--w-st),0 1px 2px rgb(0 0 0 / .2)}
+.jelly:hover{--dot:7px}
+.jelly:active{--dot:4px}
+.jelly:focus-visible{outline:2px solid var(--w-focus);outline-offset:0;border-radius:4px}
+/* Обычный ползунок: залитая часть — рамка-картинка слева от ручки. */
+input[type=range]:not(.kelvin-range){-webkit-appearance:none;appearance:none;height:32px;min-height:0;padding:0;border:0;margin-block:0;overflow:hidden;border-radius:4px;background:linear-gradient(var(--w-strong) 0 0) 50%/100% 4px no-repeat;
+  --fill:linear-gradient(transparent 8px,var(--w-acc) 0 12px,transparent 0) 0 0 0 1/0 0 0 100vw/0 0 0 100vw;--dot:5px;--hand:radial-gradient(var(--w-acc) var(--dot),transparent calc(var(--dot) + .6px)),var(--w-solid)}
+input[type=range]:hover{--dot:7px}
+input[type=range]:active{--dot:4px}
+input[type=range]:not(.kelvin-range)::-webkit-slider-runnable-track{height:20px;background:none}
+input[type=range]:not(.kelvin-range)::-webkit-slider-thumb{-webkit-appearance:none;box-sizing:border-box;width:20px;height:20px;margin:0;border:0 solid;border-radius:50%;background:var(--hand);border-image:var(--fill);box-shadow:inset 0 0 0 1px var(--w-st)}
+input[type=range]:not(.kelvin-range)::-moz-range-track{height:20px;background:none}
+input[type=range]:not(.kelvin-range)::-moz-range-thumb{box-sizing:border-box;width:20px;height:20px;border:0 solid;border-radius:50%;background:var(--hand);border-image:var(--fill)}
+input[type=range]:disabled{opacity:.4}
+
+/* ---------- кнопки плеера: плоские 40, главная — круг с цветным кольцом, как в Media Player ---------- */
+.cbtn .ic{width:18px;height:18px}
+.cbtn.on{background:none;color:var(--w-acct)}
+.cbtn.on:hover{background:var(--w-s2);color:var(--w-acct)}
+:is(.music-panel .np:not([data-state=idle],[data-state=loading]) .controls,#plh [class*="_controls_"]){display:flex;align-items:center;justify-content:center;gap:4px;width:auto;margin:0;padding:0}
+/* Без «повтора» справа пусто: держим главную кнопку по центру. */
+#plh:not([data-state=idle],[data-state=loading]) [class*="_controls_"]:not(:has(#pl-repeat))::after{content:"";width:40px}
+:is(.music-panel .np .controls,#plh [class*="_controls_"]) .cbtn{flex:none;width:40px;height:40px;margin:0;border-radius:4px}
+:is(#np-toggle,#pl-toggle):not(#m),.cbtn.big{width:48px;height:48px;margin:0 4px;border:2px solid transparent;border-radius:50%;background:linear-gradient(var(--w-ring,var(--w-card)) 0 0) padding-box,linear-gradient(135deg,var(--w-acc),var(--w-ring2)) border-box;color:var(--w-t1);box-shadow:none;opacity:1;filter:none}
+:is(#np-toggle,#pl-toggle):not(#m):hover,.cbtn.big:hover{border:2px solid transparent;background:linear-gradient(var(--w-raise2) 0 0) padding-box,linear-gradient(135deg,var(--w-acc),var(--w-ring2)) border-box;color:var(--w-t1);filter:none}
+:is(#np-toggle,#pl-toggle):not(#m):active,.cbtn.big:active{color:var(--w-t2);transform:none}
+:is(#np-toggle,#pl-toggle):not(#m) .ic{width:20px;height:20px}
+
+/* ---------- плеер на главной ---------- */
+.music-panel .np .cover{border:1px solid var(--w-cst);border-radius:4px;background:var(--w-raise);box-shadow:none}
+.music-panel .np .cover .ic{color:var(--w-t2)}
+.np[data-state=paused] .cover{transform:none}
+.custom-grid .music-panel .np .cover{border-radius:8px!important}
+.np:not([data-cover=full]) .artwork,#plh .artwork{display:none}
+.music-panel .np:not([data-cover=full]){--fg:var(--w-t1);--fg2:var(--w-t2);--fg3:var(--w-t2);--ink2:var(--w-t1);color:var(--w-t1)}
+.music-panel .np:not([data-cover=full]) :is(.np-artist,.progress,.meter,.open-player){color:var(--w-t2)}
+.dashboard .music-panel .np{padding:16px;gap:8px}
+.dashboard:not(.custom-grid) .music-panel .mu-top{gap:0 12px;margin:0}
+.dashboard:not(.custom-grid) .music-panel .cover{width:56px}
+.dashboard:not(.custom-grid) .music-panel .np .np-title{font-size:18px;line-height:24px}
+.dashboard:not(.custom-grid) .music-panel .np .np-artist{margin:0;font-size:12px;line-height:16px}
+.music-panel .open-player{gap:4px;height:32px;border-radius:4px}
+.music-panel .open-player > .ic{width:14px;height:14px}
+.music-panel .np :is(.np-eq,.np-eq i){background:none}
+.music-panel .np .np-eq i,.nav-eq i{width:3px;border-radius:2px;background:var(--w-acc)}
+.music-panel .np .progress{grid-template-columns:auto minmax(0,1fr) auto;gap:12px;margin:0;font:400 12px/16px var(--sans)}
+.music-panel .np .progress :is(#np-cur,#np-dur){min-width:28px}
+.music-panel .np .progress #np-dur:empty{display:none}
+/* Громкость: значок динамика вместо «0%». */
+.music-panel .np .inline-volume .meter{grid-template-columns:28px minmax(0,1fr) auto;gap:12px}
+.music-panel .np .inline-volume .meter > span{width:20px;height:20px;overflow:hidden;font-size:0;background:var(--w-t1);-webkit-mask:var(--w-vol) center/20px no-repeat;mask:var(--w-vol) center/20px no-repeat}
+.music-panel .np .inline-volume output{min-width:28px;font-size:12px}
+/* Обложка во весь плеер: всё белое поверх фото. */
+.np[data-cover=full]:has(img.ok){--w-acc:#fff;--w-ring2:#fff;--w-ring:rgb(0 0 0 / .35);--w-raise2:rgb(0 0 0 / .5);--w-strong:rgb(255 255 255 / .4);--w-t1:#fff;--w-s2:rgb(255 255 255 / .12)}
+/* Строка поиска, когда ничего не играет. */
+.music-panel .np .np-form{gap:8px;margin:0}
+.music-panel .np .np-form input{height:36px}
+.music-panel .np .np-form .cbtn.big{width:36px;height:36px;margin:0;border:1px solid var(--w-st);border-radius:4px;background:var(--w-acc);color:var(--w-onacc)}
+:is(.np-quick-play,.np-quick-open){height:32px;border:1px solid var(--w-st);border-radius:4px;background:var(--w-c1) padding-box;color:var(--w-t1);font-size:14px}
+:is(.np-quick-play,.np-quick-open):hover{border:1px solid var(--w-st);background:var(--w-c2) padding-box;color:var(--w-t1)}
+@container (max-width:310px) {
+  .music-panel .np .controls{gap:0}
+  .music-panel .np .controls .cbtn{width:36px;height:36px}
+}
+@media (min-width:861px) and (max-height:800px) {
+  .dashboard .music-panel .np{padding:12px 16px;gap:4px}
+  #np-toggle:not(#m){width:40px;height:40px}
+  .music-panel :is(.progress,#np-vol) .jelly{height:28px}
+}
+/* Низкий виджет. */
+@container hw (min-height:150px) and (max-height:235px) {
+  .music-panel .np:not(#m){padding:12px 16px!important;gap:2px!important}
+  .music-panel .np .cover:not(#m){width:44px!important;height:44px}
+  .music-panel .np .controls .cbtn:not(#m){width:36px;height:36px!important}
+  .music-panel .np :is(.progress,#np-vol) .jelly:not(#m){height:26px}
+  .music-panel .np .np-title:not(#m){font-size:14px!important;line-height:20px}
+  .music-panel .np .np-artist:not(#m){font-size:12px!important;line-height:16px}
+}
+
+/* ---------- страница «Плеер» ---------- */
+#plh{border:1px solid var(--w-cst);border-radius:8px;background:var(--w-cb) padding-box;box-shadow:none;color:var(--w-t1)}
+#plh [class*="_cover_"]{border:1px solid var(--w-cst);border-radius:4px;background:var(--w-raise);box-shadow:none}
+#plh [class*="_cover_"] .ic{color:var(--w-t2)}
+#plh [class*="_kicker_"]{color:var(--w-t2);font-size:12px;line-height:16px;text-transform:none}
+#plh [class*="_title_"]{color:var(--w-t1);font-size:20px;line-height:28px;--w:600}
+#plh [class*="_artist_"]{color:var(--w-t2);font-size:14px;line-height:20px}
+#plh [class*="_seek_"]{grid-template-columns:auto minmax(0,1fr) auto;gap:12px;margin:0;color:var(--w-t2);font:400 12px/16px var(--sans)}
+#plh [class*="_seek_"] > :is(:first-child,:last-child){min-width:28px}
+#plh [class*="_volume_"]{grid-template-columns:20px minmax(0,1fr) auto;gap:12px;color:var(--w-t1)}
+#plh [class*="_volume_"] .ic{width:18px;height:18px}
+#plh [class*="_volume_"] .vol-big{min-width:28px;color:var(--w-t2);font-size:12px;--w:400}
+#plh [class*="_actions_"]{gap:4px}
+#plh [class*="_actions_"] .cbtn{width:36px;height:36px;border:0;border-radius:4px}
+@media (min-width:861px) {
+  #plh{padding:16px 20px;gap:4px 28px}
+  #plh:not([data-state=idle],[data-state=loading]) [class*="_top_"]{grid-template-columns:72px minmax(0,1fr);gap:16px}
+}
+@media (min-width:861px) and (max-width:1300px) {
+  #plh{column-gap:20px}
+  #plh:not([data-state=idle],[data-state=loading]) [class*="_top_"]{grid-template-columns:60px minmax(0,1fr);gap:12px}
+}
+@media (max-width:860px) {
+  #plh{padding:16px;gap:12px}
+  #plh [class*="_top_"]{grid-template-columns:64px minmax(0,1fr);gap:12px}
+  #plh:not([data-state=idle],[data-state=loading]) :is([class*="_bottom_"],[class*="_bar_"]){display:flex;flex-direction:column;align-items:stretch;gap:8px}
+  #plh [class*="_controls_"]{order:0}
+  #plh:is([data-state=idle],[data-state=loading]) [class*="_bottom_"]{display:flex;align-items:center;gap:16px}
+  #plh:is([data-state=idle],[data-state=loading]) [class*="_volume_"]{flex:1;order:0;padding:0}
+  #plh:is([data-state=idle],[data-state=loading]) [class*="_controls_"]{order:1}
+  #plh:not([data-state=idle],[data-state=loading]) [class*="_volume_"]{order:1;padding:0}
+  #plh [class*="_actions_"]{order:2;margin:0}
+  #plh [class*="_actions_"] .cbtn{width:auto;height:32px;padding:0 11px;gap:8px;border:1px solid var(--w-st);border-top-color:var(--w-stop);border-bottom-color:var(--w-sbot);background:var(--w-c1) padding-box;font:400 14px/20px var(--sans)}
+  #plh [class*="_actions_"] .cbtn .ic{width:16px;height:16px}
+}
+
+/* ---------- страница «Плеер»: источники и очередь ---------- */
+.dj-tree,.dj-detail,.dj-qbar{border:1px solid var(--w-cst);border-radius:8px;background:var(--w-cb) padding-box}
+.dj-tree{padding:8px 4px}
+.dj-filter{height:32px;margin:0 4px 8px;padding:0 10px;gap:8px;border:1px solid var(--w-st);border-bottom-color:var(--w-sst);border-radius:4px;background:var(--w-c1) padding-box;color:var(--w-t2)}
+.dj-filter:focus-within{border-bottom-color:var(--w-acc);box-shadow:inset 0 -1px 0 var(--w-acc)}
+.dj-filter :is(.dj-filter-ic,.dj-clear) .ic{width:14px;height:14px}
+.dj-filter input{font-size:14px}
+.dj-lbl{padding:12px 16px 4px;color:var(--w-t2);font-size:12px;line-height:16px;text-transform:none}
+.dj-item{position:relative;width:auto;min-height:36px;margin:2px 4px;padding:0 12px;gap:12px;border-radius:4px;color:var(--w-t1);font-size:14px}
+.dj-item .dj-ico{opacity:1}
+.dj-item .dj-ico .ic{width:16px;height:16px}
+.dj-item:is(:hover,.on){background:var(--w-s2);color:var(--w-t1)}
+.dj-item.on::before{content:"";position:absolute;left:0;top:calc(50% - 8px);width:3px;height:16px;border-radius:2px;background:var(--w-acc)}
+.dj-item small,.dj-item.on small{color:var(--w-t2)}
+.dj-find-btn{background:none}
+.dj-qopen{height:28px;border-radius:4px}
+.sources{gap:0;border:0}
+.sources button{position:relative;min-height:40px;padding:0 12px;border:0;background:none;color:var(--w-t2);font-size:14px}
+.sources button[aria-pressed=true]{background:linear-gradient(var(--w-acc) 0 0) 50% calc(100% - 2px)/16px 3px no-repeat;color:var(--w-t1);--w:600}
+#player-queue [class*="_row_"]{border-radius:4px}
+#player-queue [class*="_row_"][class*="_current_"]{background:var(--w-s2);color:var(--w-acct)}
+#player-queue [class*="_image_"]{border-radius:4px;background:var(--w-raise)}
+#player-queue [class*="_field_"]{border-radius:4px}
